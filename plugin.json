@@ -1,0 +1,10 @@
+{
+  "id": "sysinfo",
+  "name": "SysInfo",
+  "description": "Mostra versão do kernel e uptime no painel",
+  "version": "1.0.0",
+  "author": "river",
+  "icon": "memory",
+  "type": "widget",
+  "component": "./SysInfo.qml"
+}
